@@ -72,6 +72,8 @@ A Wire Pinout Table has been also been made for ease of creating this project yo
 
 [Click here to open the simulation](https://wokwi.com/projects/484627527649736705)
 
+**Note: The simulation is not completely functional. The available WS2812 Matrix at the time has a different layout from the physical build's matrix, leading to glitched layouts at the menu pages & unaligned joystick movements. The wiring is 100% correct and matches the physical build's, though.**
+
 ## 🖼️ Project Photo
 
 See the project (may have some issues viewing it on desktop):
